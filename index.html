@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gugan M R | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">GMR</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Gugan M R</h1>
+      <div class="hero-typed">
+        <span id="typed-text"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-sub">Full-Stack Developer & AI Enthusiast crafting scalable web experiences.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+      <div class="hero-socials">
+        <a href="mailto:gugan.mr2024cse@sece.ac.in"><i class="fas fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/gugan-m-r-400560304" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/Gugan07" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://leetcode.com/u/Gugan_07/" target="_blank"><i class="fas fa-leetcode"></i></a>
+      </div>
+    </div>
+    <div class="hero-scroll"><span></span></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="about-grid">
+        <div class="about-avatar">
+          <div class="avatar-ring">
+            <div class="avatar-inner">GMR</div>
+          </div>
+          <div class="about-stats">
+            <div class="stat"><span>100+</span><p>LeetCode</p></div>
+            <div class="stat"><span>1000+</span><p>SkillRack</p></div>
+          </div>
+        </div>
+        <div class="about-text">
+          <h3>MERN Stack Developer & AI Explorer</h3>
+          <p>I'm a Computer Science student at <strong>Sri Eshwar College of Engineering</strong> (2024–2028), passionate about building full-stack applications and AI-powered solutions.</p>
+          <p>I interned at <strong>Dyashin Technosoft Pvt. Ltd.</strong> where I developed scalable MERN stack applications. I love solving complex problems, exploring ML, and building products that create real impact.</p>
+          <div class="edu-cards">
+            <div class="edu-card">
+              <i class="fas fa-university"></i>
+              <div>
+                <strong>B.E. Computer Science</strong>
+                <span>Sri Eshwar College of Engineering · 2024–2028 · CGPA: 7.43</span>
+              </div>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <div class="skill-icon"><i class="fas fa-code"></i></div>
+          <h4>Languages</h4>
+          <div class="tags">
+            <span>C</span><span>C++</span><span>JavaScript</span><span>Java</span><span>HTML</span><span>CSS</span><span>Scala</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-icon"><i class="fas fa-layer-group"></i></div>
+          <h4>Frameworks</h4>
+          <div class="tags">
+            <span>React.js</span><span>React Native</span><span>Node.js</span><span>Express.js</span><span>NestJS</span><span>Spring Boot</span><span>TailwindCSS</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-icon"><i class="fas fa-database"></i></div>
+          <h4>Databases</h4>
+          <div class="tags">
+            <span>MongoDB</span><span>MySQL</span><span>SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-icon"><i class="fas fa-tools"></i></div>
+          <h4>Tools & DevOps</h4>
+          <div class="tags">
+            <span>Git</span><span>GitHub</span><span>Docker</span><span>Postman</span><span>GitHub Actions</span><span>Vercel</span><span>AWS</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-icon"><i class="fas fa-brain"></i></div>
+          <h4>Core Concepts</h4>
+          <div class="tags">
+            <span>DSA</span><span>OOPs</span><span>DBMS</span><span>REST APIs</span><span>CI/CD</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Featured <span>Projects</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-temperature-high"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/Gugan07" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Heatwave Vulnerability</h3>
+          <p class="project-subtitle">AI-Alert System</p>
+          <p class="project-desc"> An AI-powered heatwave risk mapping and health alert platform that displays real-time heat risk on an interactive map, calculates vulnerability scores, and sends alert simulations.</p>
+          <div class="project-tags">
+            <span>React</span><span>TailwindCss</span><span>JavaScript</span>
+          </div>
+          <div class="project-year">2025</div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-film"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/Gugan07/MovieVerse.git" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="https://movie-verse-black-phi.vercel.app/" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Movieverse</h3>
+          <p class="project-subtitle">Movie Review & Discovery Platform</p>
+          <p class="project-desc">Full-stack movie review site inspired by Letterboxd. Users can browse, rate and review movies with authentication, review feeds, and movie search via RESTful APIs.</p>
+          <div class="project-tags">
+            <span>React</span><span>TailwindCss</span><span>REST API</span>
+          </div>
+          <div class="project-year">2025</div>
+        </div>
+
+        <div class="project-card featured">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-smog"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/Gugan07" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="featured-badge">SIH Project</div>
+          <h3>AI Pollution Dashboard</h3>
+          <p class="project-subtitle">Delhi-NCR AQI Monitoring</p>
+          <p class="project-desc">AI-powered platform for real-time pollution monitoring and forecasting. Built ML models to identify pollution sources and predict AQI trends (24–72 hrs) using satellite and IoT data.</p>
+          <div class="project-tags">
+            <span>ML</span><span>Python</span><span>IoT</span><span>Dashboard</span>
+          </div>
+          <div class="project-year">2025</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Experience & <span>Achievements</span></h2>
+      <div class="exp-grid">
+
+        <div class="timeline">
+          <h3 class="timeline-title">Experience</h3>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2024</span>
+              <h4>MERN Stack Intern</h4>
+              <p class="timeline-company">Dyashin Technosoft Pvt. Ltd.</p>
+              <p>Developed and integrated full-stack web applications using the MERN stack. Built scalable backend services, responsive frontend interfaces, and RESTful APIs.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="achievements">
+          <h3 class="timeline-title">Achievements</h3>
+          <div class="achievement-card">
+            <i class="fas fa-trophy"></i>
+            <div>
+              <strong>1st Place – Freshathon</strong>
+              <p>Sri Eshwar College of Engineering</p>
+            </div>
+          </div>
+          <div class="achievement-card">
+            <i class="fas fa-flag"></i>
+            <div>
+              <strong>Smart India Hackathon (SIH)</strong>
+              <p>Represented college at institutional level through project proposal submission</p>
+            </div>
+          </div>
+          <h3 class="timeline-title" style="margin-top:2rem">Certifications</h3>
+          <div class="cert-list">
+            <div class="cert-item"><i class="fas fa-certificate"></i> Supervised ML: Regression & Classification</div>
+            <div class="cert-item"><i class="fas fa-certificate"></i> DSA using C and C++ – Udemy</div>
+            <div class="cert-item"><i class="fas fa-certificate"></i> Python for AI Development – Coursera</div>
+            <div class="cert-item"><i class="fas fa-certificate"></i> Complete Masterclass for Photoshop – Udemy</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>I'm currently open to internship and full-time opportunities. Whether you have a question or just want to say hi — my inbox is always open!</p>
+          <div class="contact-links">
+            <a href="tel:8825930927"><i class="fas fa-phone"></i> +91 8825930927</a>
+            <a href="mailto:gugan.mr2024cse@gmail.com"><i class="fas fa-envelope"></i> gugan.mr2024cse@gmail.com</a>
+            <a href="https://www.linkedin.com/in/gugan-m-r-400560304" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="https://github.com/Gugan07" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Designed & Built by <span>Gugan M R</span> · 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
